@@ -1,5 +1,6 @@
 # 15/02/2022
-# -Aarón García -Rafael Muñiz -Mario Lada -Jorge López -Alejandro Galán
+# Participantes
+-Aarón García -Rafael Muñiz -Mario Lada -Jorge López -Alejandro Galán
 # Reparto de trabajo
 Hemos decidido que la temática de nuestra tienda y también hemos pensado en la división inicial de trabajo del Front-end y Back-end. 
 Back-end: Será desarrollado por Rafael Muñiz y Alejandro Galán
