@@ -6,7 +6,7 @@ Hemos decidido que la temática de nuestra tienda y también hemos pensado en la
 * Back-end: Será desarrollado por Rafael Muñiz y Alejandro Galán
 * Front-end: Será desarrollado por Mario Lada, Aarón García y Jorge López.
 Esto es una asignación inicial, si ocurre algo según se desarrolla el proyecto puede haber cambios. 
-Seguiremos trabajando con la documentación. También intentaremos abordar el punto 4 de la documentación del que se encargará Mario Lada.
+* Seguiremos trabajando con la documentación. También intentaremos abordar el punto 4 de la documentación del que se encargará Mario Lada.
 # Revisión issues de reuniones anteriores
 Primera parte de la issue: https://github.com/Arquisoft/dede_es2a/issues/10#issue-1137899646 completada. La segunda parte la cerraremos cuando
 despleguemos la documentación.
