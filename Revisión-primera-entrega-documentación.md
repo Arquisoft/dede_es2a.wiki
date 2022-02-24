@@ -5,17 +5,22 @@
 
 # Reparto de trabajo
 Cada uno realizará el diagrama de secuencia que le corresponda (https://github.com/Arquisoft/dede_es2a/issues/23).
+
 Trabajo Jorge: 
 - https://github.com/Arquisoft/dede_es2a/issues/22
 - https://github.com/Arquisoft/dede_es2a/issues/26
+
 Trabajo Rafa:
 - https://github.com/Arquisoft/dede_es2a/issues/24
+
 Trabajo Mario:
 - https://github.com/Arquisoft/dede_es2a/issues/25
 - https://github.com/Arquisoft/dede_es2a/issues/20
+
 Trabajo Aarón:
 - https://github.com/Arquisoft/dede_es2a/issues/22
 - https://github.com/Arquisoft/dede_es2a/issues/21
+
 Trabajo Alejandro:
 - https://github.com/Arquisoft/dede_es2a/issues/32
 - https://github.com/Arquisoft/dede_es2a/issues/30
