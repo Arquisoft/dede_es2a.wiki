@@ -1,1 +1,1 @@
-Mario Lada Martínez, Jorge López Peláez, Rafael Muñiz Reguera, Alejandro Galán Freire, Aarón García García
+DeNostalgia: Mario Lada Martínez, Jorge López Peláez, Rafael Muñiz Reguera, Alejandro Galán Freire, Aarón García García
